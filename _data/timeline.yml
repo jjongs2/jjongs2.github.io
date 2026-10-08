@@ -60,11 +60,16 @@
 
     - date: 25년 9월
       title: PCCP (프로그래머스 인증시험)
-      description: Python Lv.5
+      description: Python Lv.5 (1000/1000점)
 
 - year: 2026
   events:
-    - date: 26년 4월
-      title: AE Wiki
-      url: https://ae-wiki.jjongs2.workers.dev/
-      description: 차량용 임베디드 시스템 지식 아카이브
+    - date: 26년 9월
+      title: ticket-runner
+      url: https://jjongs2.github.io/ticket-runner/ko/
+      description: 에이전트 워크플로우 자동화 파이프라인
+
+    - date: 26년 9월
+      title: Æ wiki
+      url: https://ash-wiki.pages.dev/
+      description: 차량용 임베디드 지식 위키
