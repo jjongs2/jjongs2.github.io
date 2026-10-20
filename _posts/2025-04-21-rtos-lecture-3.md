@@ -2,10 +2,12 @@
 title: "[RTOS] Lecture 3"
 description: Real-Time Operating Systems
 date: 2025-04-21 08:53:03 +0900
-categories: [Automotive Embedded Systems, Real-Time Operating Systems]
+categories: [Automotive Embedded, Real-Time Operating Systems]
 math: true
 mermaid: true
 ---
+
+> 이 글은 [위키](https://ash-wiki.pages.dev/)로 대체되어 더이상 갱신되지 않습니다.
 
 ## Resource Sharing
 

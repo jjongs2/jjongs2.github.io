@@ -2,8 +2,10 @@
 title: "[SWE] Lecture 2"
 description: ASPICE 개요
 date: 2025-02-10 10:29:26 +0900
-categories: [Automotive Embedded Systems, Software Engineering]
+categories: [Automotive Embedded, Software Engineering]
 ---
+
+> 이 글은 [위키](https://ash-wiki.pages.dev/)로 대체되어 더이상 갱신되지 않습니다.
 
 ## Background
 

@@ -2,9 +2,11 @@
 title: "[SWE] Lecture 3"
 description: ISO 26262 개요
 date: 2025-02-17 08:39:29 +0900
-categories: [Automotive Embedded Systems, Software Engineering]
+categories: [Automotive Embedded, Software Engineering]
 math: true
 ---
+
+> 이 글은 [위키](https://ash-wiki.pages.dev/)로 대체되어 더이상 갱신되지 않습니다.
 
 ## What is Safety?
 

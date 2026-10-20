@@ -2,7 +2,7 @@
 title: Introduction
 description: AURIX™ TC275 ShieldBuddy
 date: 2025-02-22 10:15:53 +0900
-categories: [Automotive Embedded Systems, Microcontroller]
+categories: [Automotive Embedded, Microcontroller]
 tags: [tc275]
 image:
   path: https://assets.infineon.com/is/image/infineon/hitex-shieldbuddytc275.jpeg
@@ -48,7 +48,7 @@ _TC275 internal layout[^tc275]_
 |  [**PWM**]({{ site.url }}/posts/tc275-pwm/)  | ADC 값에 따라 PWM 신호를 생성하여 LED 밝기 조절 |
 
 > [GitHub 리포지토리](https://github.com/jjongs2/tc275) 참고
-> {: .prompt-info }
+{: .prompt-info }
 
 ### Prerequisites
 

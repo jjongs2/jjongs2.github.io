@@ -2,8 +2,10 @@
 title: "[SWE] Lecture 1"
 description: 자동차 소프트웨어 개발 프로세스 개요
 date: 2025-02-03 07:45:52 +0900
-categories: [Automotive Embedded Systems, Software Engineering]
+categories: [Automotive Embedded, Software Engineering]
 ---
+
+> 이 글은 [위키](https://ash-wiki.pages.dev/)로 대체되어 더이상 갱신되지 않습니다.
 
 ## Era of SDV
 
