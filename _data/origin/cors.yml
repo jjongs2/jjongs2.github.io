@@ -32,8 +32,8 @@ fontawesome:
 search:
   js: https://cdn.jsdelivr.net/npm/simple-jekyll-search@1/dest/simple-jekyll-search.min.js
 
-mermaid:
-  js: https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js
+mermaid: # pinned: gantt `dateFormat X` breaks from 11.12.0 (mermaid-js/mermaid#8312)
+  js: https://cdn.jsdelivr.net/npm/mermaid@11.11.0/dist/mermaid.min.js
 
 dayjs:
   js:
