@@ -1,0 +1,10 @@
+{%- comment -%}
+  Prints `include.text`, wrapping each term in `site.data.resume.nobreak`
+  so that a hyphenated term such as A-SPICE never splits across lines.
+{%- endcomment -%}
+{%- assign _text = include.text -%}
+{%- for term in site.data.resume.nobreak -%}
+  {%- capture _kept -%}<span class="resume-nobr">{{ term }}</span>{%- endcapture -%}
+  {%- assign _text = _text | replace: term, _kept -%}
+{%- endfor -%}
+{{- _text -}}
