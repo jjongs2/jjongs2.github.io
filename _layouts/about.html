@@ -82,16 +82,25 @@ layout: default
                 <a href="{{ link.url | relative_url }}">{{ link.label }}</a>
               {% endfor %}
             </p>
-            <h3 class="resume-title">
-              {% if entry.url %}
-                <a href="{{ entry.url }}">{{ entry.title }}</a>
-              {% else %}
-                {{ entry.title }}
+            <div class="resume-heading">
+              <h3 class="resume-title">
+                {% if entry.url %}
+                  <a href="{{ entry.url }}">{{ entry.title }}</a>
+                {% else %}
+                  {{ entry.title }}
+                {% endif %}
+                {% if entry.short %}
+                  <span class="resume-short">{{ entry.short }}</span>
+                {% endif %}
+              </h3>
+              {% if entry.tags %}
+                <ul class="resume-tags" role="list" aria-label="사용 기술">
+                  {% for tag in entry.tags %}
+                    <li>{{ tag }}</li>
+                  {% endfor %}
+                </ul>
               {% endif %}
-              {% if entry.short %}
-                <span class="resume-short">{{ entry.short }}</span>
-              {% endif %}
-            </h3>
+            </div>
             <ul class="resume-bullets">
               {% for bullet in entry.bullets %}
                 {% if bullet.text %}
@@ -103,13 +112,6 @@ layout: default
                 {% endif %}
               {% endfor %}
             </ul>
-            {% if entry.tags %}
-              <ul class="resume-tags" role="list" aria-label="사용 기술">
-                {% for tag in entry.tags %}
-                  <li>{{ tag }}</li>
-                {% endfor %}
-              </ul>
-            {% endif %}
           </article>
         {% endfor %}
       </div>
