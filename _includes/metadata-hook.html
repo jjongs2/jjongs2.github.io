@@ -1,1 +1,7 @@
 <!-- A placeholder to allow defining custom metadata -->
+
+<!-- Pretendard web font. `type` is the asset origin set by `origin-type.html`; the self-hosted one has no copy. -->
+{% assign pretendard = site.data.origin[type].pretendard %}
+{% if pretendard %}
+  <link rel="stylesheet" href="{{ pretendard }}">
+{% endif %}
