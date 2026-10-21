@@ -6,6 +6,7 @@ layout: default
 
 {% assign resume = site.data.resume %}
 
+{% capture resume_html %}
 <article class="px-1 resume">
   <header class="resume-header">
     <h1 class="resume-name">{{ resume.profile.name }}</h1>
@@ -187,3 +188,6 @@ layout: default
     </div>
   </section>
 </article>
+{% endcapture %}
+
+{% include new-tab-links.html content=resume_html %}
