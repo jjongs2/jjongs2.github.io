@@ -1,10 +1,11 @@
 # About page data. `print: false` hides an item when printed; `print_text: false` hides only an
-# education entry's description. Quote dates and any text holding ": " or " #".
+# education entry's description. Quote dates and prose (summary, text, bullets); quote other
+# text only when it holds ": " or " #".
 
 profile:
   name: 송기종
   role: [차량·임베디드, SW 개발]
-  summary: 소프트웨어, 그리고 AI가 차량을 정의하는 시대에 속도와 신뢰는 더 이상 trade-off가 아닙니다. 빠르고, 그래서 더 바른 프로세스를 만들어 가고 싶습니다.
+  summary: "소프트웨어, 그리고 AI가 차량을 정의하는 시대에 속도와 신뢰는 더 이상 trade-off가 아닙니다. 빠르고, 그래서 더 바른 프로세스를 만들어 가고 싶습니다."
   links:
     - label: jjongs212@gmail.com
       url: mailto:jjongs212@gmail.com
@@ -19,7 +20,7 @@ education:
   - title: 현대오토에버 모빌리티 임베디드 SW 스쿨 4기
     period: "2024.12 - 2025.06"
     meta: 한국전파진흥협회, 6개월(1,000시간)
-    text: MCU 프로그래밍, A-SPICE, 기능 안전, 차량 통신, RTOS, AUTOSAR 기초, SW 테스팅, 사이버보안, OTA
+    text: "MCU 프로그래밍, A-SPICE, 기능 안전, 차량 통신, RTOS, AUTOSAR 기초, SW 테스팅, 사이버보안, OTA"
     print_text: false
     subs:
       - title: tc275
@@ -31,19 +32,19 @@ education:
         url: https://github.com/jjongs2/42cursus
     period: "2022.07 - 2023.07"
     meta: 이노베이션 아카데미, 1년
-    text: 강의 없이 동료 학습과 동료 평가로 진행하는 과제 16개 수행
+    text: "강의 없이 동료 학습과 동료 평가로 진행하는 과제 16개 수행"
     print_text: false
     subs:
       - title: ft_containers
         url: https://github.com/jjongs2/42cursus/tree/main/12_ft_containers
-        text: C++98 STL 컨테이너 4종(vector·map·stack·set)과 좌편향 레드블랙 트리 구현
+        text: "C++98 STL 컨테이너 4종(vector·map·stack·set)과 좌편향 레드블랙 트리 구현"
       - title: Inception
         url: https://github.com/jjongs2/42cursus/tree/main/13_Inception
-        text: Docker 컨테이너 9종(NGINX, WordPress, MariaDB, Redis, vsftpd 등)을 Alpine 이미지로 직접 빌드·구성
+        text: "Docker 컨테이너 9종(NGINX, WordPress, MariaDB, Redis, vsftpd 등)을 Alpine 이미지로 직접 빌드·구성"
         print: false
       - title: webserv
         url: https://github.com/SOONG-E/Webserv
-        text: 3인 팀. select 기반 논블로킹 C++98 HTTP 서버에서 설정 파일 파서, HTTP 응답 생성, DELETE 처리 담당
+        text: "3인 팀. select 기반 논블로킹 C++98 HTTP 서버에서 설정 파일 파서, HTTP 응답 생성, DELETE 처리 담당"
         print: false
       - title: 42체크인
         url: https://drive.google.com/file/d/1jmZWyIaccvXNrELPTrFPrPbGd-UoAuYX/view?usp=sharing
@@ -125,7 +126,7 @@ projects:
         print: false
         bullets:
           - "공개 연구 코드를 고쳐 Conv-LSTM으로 BTC 일봉 가격 예측 모델을 학습하고, 예측이 직전 가격을 따라가는 지연 현상을 찾아 평가 기준을 백테스트 수익률로 전환"
-          - GitHub Actions로 Docker 이미지 빌드, ECR push, Lambda 업데이트 자동화
+          - "GitHub Actions로 Docker 이미지 빌드, ECR push, Lambda 업데이트 자동화"
 
 credentials:
   - items:
@@ -165,7 +166,7 @@ learning:
   - title: 기술 블로그
     url: /
     period: "2023.11 - 2025.04"
-    text: CS:APP 강의 26강 정리, Wireshark Lab 12종, 차량 SW 강의 노트
+    text: "CS:APP 강의 26강 정리, Wireshark Lab 12종, 차량 SW 강의 노트"
     print: false
   - title: 알고리즘 문제 풀이
     period: "2023.09 - 2025.04"
@@ -178,10 +179,10 @@ learning:
   - title: ostep-projects
     url: https://github.com/jjongs2/ostep-projects
     period: "2024.10"
-    text: xv6 커널 실습 과제
+    text: "xv6 커널 실습 과제"
     print: false
   - title: csapp-labs
     url: https://github.com/jjongs2/csapp-labs
     period: "2024.06 - 2024.07"
-    text: CS:APP 실습 과제
+    text: "CS:APP 실습 과제"
     print: false
