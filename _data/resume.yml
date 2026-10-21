@@ -104,10 +104,10 @@ projects:
 
       - title: ticket-runner
         links:
-          - label: 저장소
-            url: https://github.com/jjongs2/ticket-runner
           - label: 위키
             url: https://jjongs2.github.io/ticket-runner/ko/
+          - label: 저장소
+            url: https://github.com/jjongs2/ticket-runner
         period: "2026.09 - 2026.10"
         meta: 개인 도구, npm 배포
         tags: [TypeScript, Claude Code]
@@ -171,10 +171,10 @@ learning:
   - title: 알고리즘 문제 풀이
     period: "2023.09 - 2025.04"
     links:
-      - label: LeetCode 데일리 챌린지
-        url: https://github.com/jjongs2/leetcode
       - label: 알고리즘 스터디
         url: https://github.com/jjongs2/algorithm-study
+      - label: LeetCode 데일리 챌린지
+        url: https://github.com/jjongs2/leetcode
     print: false
   - title: ostep-projects
     url: https://github.com/jjongs2/ostep-projects
