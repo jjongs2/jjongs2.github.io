@@ -2,7 +2,7 @@
 title: 제목은 서버리스 트레이딩 봇으로 하겠습니다. 근데 이제 딥러닝을 곁들인
 description: Serverless crypto trading bot with deep learning models
 date: 2024-07-26 10:04:07 +0900
-categories: [Toy Projects]
+categories: [Cryptocurrency]
 tags: [aws, ccxt, keras]
 mermaid: true
 ---
