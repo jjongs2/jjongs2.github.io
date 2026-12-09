@@ -5,7 +5,7 @@
 profile:
   name: 송기종
   role: [차량·임베디드, SW 개발]
-  summary: "소프트웨어, 그리고 AI가 차량을 정의하는 시대에 속도와 신뢰는 더 이상 trade-off가 아닙니다. 빠르고, 그래서 더 바른 프로세스를 만들어 가고 싶습니다."
+  summary: "소프트웨어, AI가 차량을 정의하는 시대에 속도와 신뢰는 더 이상 trade-off가 아니라고 생각합니다. 빠른, 그리고 바른 프로세스를 만들어 가고 싶습니다."
   links:
     - label: jjongs212@gmail.com
       url: mailto:jjongs212@gmail.com
@@ -48,7 +48,7 @@ education:
         print: false
       - title: 42체크인
         url: https://drive.google.com/file/d/1jmZWyIaccvXNrELPTrFPrPbGd-UoAuYX/view?usp=sharing
-        text: "42서울 SW 경진대회(2023.08 - 2023.09, 5인)에서 프로젝트 관리와 프론트엔드 구현(Next.js, TypeScript)"
+        text: "42서울 SW 경진대회(2023.08, 5인)에서 프로젝트 관리와 프론트엔드 구현(Next.js, TypeScript)"
         print: false
 
 projects:
@@ -65,8 +65,8 @@ projects:
         tags: [CANoe, CAPL, CAN-FD, vTESTstudio]
         bullets:
           - "CANoe 가상 차량(Zonal 아키텍처, CAN-FD 백본)에서 원페달 회생 레벨과 V2X 기반 Auto 모드를 제공하는 회생제동 시스템"
-          - "통신 두절·센서 이상 시 안전 상태로 전이하는 구역 제어기(ZCU) 2종을 CAPL로 구현: 신호 범위 검증과 CAN-FD 송신, 수신 타임아웃(60/150ms) 감시, NORMAL/DEGRADED/FAIL_SAFE 상태 전이, CRC16 기반 E2E 검증"
-          - "vTESTstudio 테스트 45건 전량(A-SPICE SWE.4~6 대응, 범위 이탈·타임아웃·카운터 오류 케이스 포함)과 CAN-FD DBC(Front·Center·OTA, 백본 다수) 작성"
+          - "통신 두절·센서 이상 시 안전 상태로 전이하는 구역 제어기(ZCU) 2종을 CAPL로 구현: 신호 범위 검증과 CAN-FD 송신, 수신 타임아웃 감시, NORMAL/DEGRADED/FAIL_SAFE 상태 전이, CRC16 기반 E2E 검증"
+          - "vTESTstudio 테스트 45건과 CAN-FD DBC 작성"
           - "PM: 팀 저장소 및 브랜치·커밋 규칙 문서화, Jira·Confluence 산출물 관리"
 
       - title: 스마트 선루프 시스템
@@ -81,8 +81,8 @@ projects:
         tags: [STM32, FreeRTOS, UART·DMA]
         bullets:
           - "온습도·공기질·미세먼지·빗물·속도 센서로 선루프의 닫힘·틸팅·개방을 자동 결정하는 시스템"
-          - "STM32L073RZ 중앙 게이트웨이(CGW) 통합 담당: FreeRTOS 2개 태스크와 EventGroup 동기화, UART 3채널(2채널 DMA 수신)로 모터·HMI 보드와 ESP32 연동, 팀원 센서·제어 모듈 통합"
-          - "통합 테스트의 명령 무반응 문제를 디버거와 로그로 추적했고, 통합 기간에 보율 불일치, 이벤트 대기 조건 오류, 잘못된 UART 포트 송신을 수정. printf HardFault는 malloc 없는 출력 라이브러리로 해결"
+          - "STM32L073RZ 중앙 게이트웨이(CGW) 통합 담당: FreeRTOS 태스크 동기화, UART·DMA로 모터·HMI 보드와 ESP32 연동, 팀원 모듈 통합"
+          - "통합 테스트의 명령 무반응 문제를 디버거와 로그로 추적해 보드 간 통신 오류를 수정하고, printf HardFault는 malloc 없는 출력 라이브러리로 해결"
           - "PM: Jira·Confluence·GitHub 협업 체계 운영, clang-format 도입"
 
   - title: 개인 프로젝트
@@ -99,7 +99,7 @@ projects:
         tags: [Claude Code, CI]
         bullets:
           - "LLM이 쓰고 모든 주장을 공개 출처로 검증해 게시하는 위키"
-          - "하네스 엔지니어링(작업 체계 설계): 작업 지침·표기 규약·출처 기준을 가이드로, 표기 검사·검증 에이전트·PR 리뷰를 센서로 두고, 반복된 실수를 찾아 둘을 고치는 피드백 루프 운영"
+          - "하네스 엔지니어링(작업 체계 설계): 작업 지침·표기 규약·출처 기준을 가이드로, 표기 검사·검증 에이전트·PR 리뷰를 센서로 두고, 반복된 실수를 찾아 하네스를 고치는 피드백 루프 운영"
 
       - title: ticket-runner
         links:
@@ -107,7 +107,7 @@ projects:
             url: https://jjongs2.github.io/ticket-runner/ko/
           - label: 저장소
             url: https://github.com/jjongs2/ticket-runner
-        period: "2026.09 - 2026.10"
+        period: "2026.09 - 현재"
         meta: 개인 도구, npm 배포
         tags: [TypeScript, Claude Code]
         print: false
@@ -139,7 +139,7 @@ credentials:
       - title: 정보처리기사
         issuer: 한국산업인력공단
         date: "2025.06"
-      - title: HIT! K-Job STAR 코딩대회 최우수상 (2위)
+      - title: HIT! K-Job STAR 코딩대회 최우수상(2위)
         issuer: 서울지방고용노동청
         date: "2025.05"
       - title: 2025 프로그래머스 코드챌린지 본선 진출
@@ -152,7 +152,7 @@ school:
 
 skills:
   - label: 언어
-    items: [C, C++, Python, Kotlin, TypeScript]
+    items: [C, C++, Python, TypeScript]
   - label: 임베디드
     items: ["STM32 (CubeMX, FreeRTOS, UART·DMA)", "Infineon AURIX TC275 (실습)", "ESP32 (BLE, MQTT)"]
   - label: 차량 SW
