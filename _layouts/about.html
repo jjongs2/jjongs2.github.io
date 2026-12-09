@@ -17,8 +17,22 @@ layout: default
     </p>
     <p class="resume-summary">{% include resume-text.html text=resume.profile.summary %}</p>
     <ul class="resume-links" role="list">
+      {% comment %}
+        A link with `private: <key>` takes its label from the git-ignored `_data/private.yml`,
+        so a phone number or an address reaches only a local build for printing. Without the
+        file, the item is skipped.
+      {% endcomment %}
       {% for link in resume.profile.links %}
-        <li><a href="{{ link.url }}">{{ link.label }}</a></li>
+        {% if link.private %}
+          {% assign label = site.data.private[link.private] %}
+          {% unless label %}{% continue %}{% endunless %}
+        {% else %}
+          {% assign label = link.label %}
+        {% endif %}
+        <li{% if link.print_only %} class="resume-print-only"{% endif %}>
+          {%- include resume-icon.html name=link.icon -%}
+          {%- if link.url -%}<a href="{{ link.url }}">{{ label }}</a>{%- else -%}<span>{{ label }}</span>{%- endif -%}
+        </li>
       {% endfor %}
     </ul>
   </header>

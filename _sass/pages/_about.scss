@@ -9,6 +9,7 @@
 $-gutter: 8.5rem;
 $-col-gap: 2rem;
 $-date-width: 8rem;
+$-print-date-width: 78pt; /* Fits "2023.11 - 2024.07" at 9pt. */
 
 /* Narrow screens only: print layouts are about 700px wide and must keep the two-column grid. */
 @mixin -narrow {
@@ -156,6 +157,17 @@ $-date-width: 8rem;
   flex-wrap: wrap;
   gap: 0.25rem 1.25rem;
   font-size: 0.875rem;
+
+  > li {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
+    white-space: nowrap; /* An item wraps as a whole, never inside an address or a URL. */
+  }
+
+  > .resume-print-only {
+    display: none;
+  }
 
 }
 
@@ -351,6 +363,22 @@ $-date-width: 8rem;
   white-space: nowrap;
 }
 
+.resume-icon {
+  flex: none;
+  width: 1.05em;
+  height: 1.05em;
+  fill: none;
+  stroke: var(--r-muted);
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Contact details for the printed copy only, such as a phone number and an address. */
+.resume-print-only {
+  display: none;
+}
+
 @media print {
   @page resume {
     size: a4;
@@ -398,7 +426,7 @@ $-date-width: 8rem;
 
     padding: 0 !important;
     font-size: 10pt; /* The resume guide's minimum body size. */
-    line-height: 1.42;
+    line-height: 1.5;
 
     /* The blog's light link color, so links stay recognizable in a PDF even from dark mode. */
     a {
@@ -412,6 +440,14 @@ $-date-width: 8rem;
     display: none !important;
   }
 
+  .resume-print-only {
+    display: block;
+  }
+
+  .resume-links > .resume-print-only {
+    display: inline-flex;
+  }
+
   .resume-header {
     grid-template-columns: 57pt minmax(0, 1fr);
     gap: 4.5pt 13.5pt;
@@ -419,7 +455,7 @@ $-date-width: 8rem;
   }
 
   .resume .resume-name {
-    font-size: 20pt;
+    font-size: 24pt;
   }
 
   .resume-role {
@@ -431,29 +467,36 @@ $-date-width: 8rem;
     line-height: 1.5;
   }
 
+  /* Three columns, so the second row's items line up under the first row's. */
   .resume-links {
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+    gap: 1.5pt 15pt;
     font-size: 9pt;
+    line-height: 1.35;
   }
 
   .resume-section {
     grid-template-columns: 57pt minmax(0, 1fr);
+    align-items: first baseline; /* The label sits on the first line of its content. */
     column-gap: 13.5pt;
-    padding: 6.5pt 0;
+    padding: 12.5pt 0;
   }
 
-  .resume .resume-label {
+  .resume .resume-label,
+  .resume-section:has(.resume-lines) .resume-label {
     padding-top: 0;
-    font-size: 10.5pt;
+    font-size: 10pt;
   }
 
   .resume-entry + .resume-entry {
-    margin-top: 8.5pt;
+    margin-top: 12pt;
   }
 
   .resume-meta,
   .resume-date,
   .resume-issuer {
-    font-size: 9pt;
+    font-size: 8.5pt;
   }
 
   .resume .resume-title,
@@ -462,7 +505,7 @@ $-date-width: 8rem;
   }
 
   .resume .resume-title {
-    font-size: 10.5pt;
+    font-size: 11.5pt;
   }
 
   .resume-short {
@@ -490,7 +533,7 @@ $-date-width: 8rem;
     }
 
     dt {
-      flex-basis: 61pt;
+      flex-basis: $-print-date-width;
     }
   }
 
@@ -504,12 +547,20 @@ $-date-width: 8rem;
   }
 
   .resume-line {
+    align-items: first baseline; /* Date, label, and body share one baseline. */
     column-gap: 10.5pt;
   }
 
   .resume-date {
-    flex-basis: 61pt;
-    padding-top: 1px;
+    flex-basis: $-print-date-width;
+    padding-top: 0;
+    white-space: nowrap; /* A period range stays on one line, like the single dates. */
+  }
+
+  /* Titles that are links keep the heading color, so link color marks only the meta labels. */
+  .resume-subs dt a,
+  .resume-line-stack > a {
+    color: var(--r-heading);
   }
 
   .resume-entry,

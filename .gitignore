@@ -26,6 +26,9 @@ package-lock.json
 _sass/vendors
 assets/js/dist
 
+# Private resume contact details, printed from a local build only
+_data/private.yml
+
 # Hidden system files
 *~
 .DS_Store
