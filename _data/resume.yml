@@ -4,15 +4,24 @@
 
 profile:
   name: 송기종
-  role: [차량·임베디드, SW 개발]
-  summary: "소프트웨어, AI가 차량을 정의하는 시대에 속도와 신뢰는 더 이상 trade-off가 아니라고 생각합니다. 빠른, 그리고 바른 프로세스를 만들어 가고 싶습니다."
+  role: [C/C++, 시스템 SW 개발]
+  summary: "스스로 학습하고 새로운 환경에 빠르게 적응해 온 경험을 바탕으로, 회사와 함께 성장해 나가고 싶습니다."
   links:
     - label: jjongs212@gmail.com
       url: mailto:jjongs212@gmail.com
+      icon: mail
+    - private: phone
+      icon: phone
+      print_only: true
+    - private: address
+      icon: pin
+      print_only: true
     - label: github.com/jjongs2
       url: https://github.com/jjongs2
+      icon: github
     - label: jjongs2.github.io
-      url: https://jjongs2.github.io/about/
+      url: https://jjongs2.github.io/
+      icon: globe
 
 nobreak: [A-SPICE, CAN-FD] # never split at the hyphen
 
@@ -20,31 +29,29 @@ education:
   - title: 현대오토에버 모빌리티 임베디드 SW 스쿨 4기
     period: "2024.12 - 2025.06"
     meta: 한국전파진흥협회, 6개월(1,000시간)
-    text: "MCU 프로그래밍, A-SPICE, 기능 안전, 차량 통신, RTOS, AUTOSAR 기초, SW 테스팅, 사이버보안, OTA"
+    text: "C/C++, MCU 프로그래밍, RTOS, 차량 통신, SW 테스팅"
     print_text: false
     subs:
       - title: tc275
         url: https://github.com/jjongs2/tc275
-        text: "AURIX TC275 주변장치 실습: GPIO·ERU·STM·ADC·PWM(GTM TOM)"
+        text: "AURIX TC275 주변장치 실습: GPIO·ERU·STM·ADC·PWM"
+        print: false
   - title: 42서울
     links:
       - label: 저장소
         url: https://github.com/jjongs2/42cursus
     period: "2022.07 - 2023.07"
     meta: 이노베이션 아카데미, 1년
-    text: "강의 없이 동료 학습과 동료 평가로 진행하는 과제 16개 수행"
-    print_text: false
+    text: "강의 없이 동료 학습·동료 평가로 과제 16개 수행"
     subs:
-      - title: ft_containers
-        url: https://github.com/jjongs2/42cursus/tree/main/12_ft_containers
-        text: "C++98 STL 컨테이너 4종(vector·map·stack·set)과 좌편향 레드블랙 트리 구현"
+      - title: POSIX 과제
+        text: "Philosophers(스레드·mutex), minishell(파이프·리다이렉션·시그널 담당)"
+      - title: webserv
+        url: https://github.com/SOONG-E/Webserv
+        text: "3인 팀 C++98 HTTP 서버(select)에서 설정 파서, 응답 생성, 디렉터리 리스팅, DELETE 담당"
       - title: Inception
         url: https://github.com/jjongs2/42cursus/tree/main/13_Inception
         text: "Docker 컨테이너 9종(NGINX, WordPress, MariaDB, Redis, vsftpd 등)을 Alpine 이미지로 직접 빌드·구성"
-        print: false
-      - title: webserv
-        url: https://github.com/SOONG-E/Webserv
-        text: "3인 팀. select 기반 논블로킹 C++98 HTTP 서버에서 설정 파일 파서, HTTP 응답 생성, DELETE 처리 담당"
         print: false
       - title: 42체크인
         url: https://drive.google.com/file/d/1jmZWyIaccvXNrELPTrFPrPbGd-UoAuYX/view?usp=sharing
@@ -52,23 +59,42 @@ education:
         print: false
 
 projects:
-  - title: 차량·임베디드 프로젝트
+  - title: 시스템 프로그래밍
     entries:
-      - title: 가상 회생제동 시스템
+      - title: xv6 커널 실습
         links:
-          - label: 발표 자료
-            url: https://drive.google.com/file/d/1tjZM6xdwJL-golA3xD4O-ONZ6zAMtA0U/view?usp=sharing
           - label: 저장소
-            url: https://github.com/sapaghetti/regenerative-braking-system
-        period: "2025.05 - 2025.06"
-        meta: 교육 팀 프로젝트 (5인), PM
-        tags: [CANoe, CAPL, CAN-FD, vTESTstudio]
+            url: https://github.com/jjongs2/ostep-projects
+        period: "2024.10 - 2024.11"
+        meta: OSTEP, 개인
+        tags: [C]
         bullets:
-          - "CANoe 가상 차량(Zonal 아키텍처, CAN-FD 백본)에서 원페달 회생 레벨과 V2X 기반 Auto 모드를 제공하는 회생제동 시스템"
-          - "통신 두절·센서 이상 시 안전 상태로 전이하는 구역 제어기(ZCU) 2종을 CAPL로 구현: 신호 범위 검증과 CAN-FD 송신, 수신 타임아웃 감시, NORMAL/DEGRADED/FAIL_SAFE 상태 전이, CRC16 기반 E2E 검증"
-          - "vTESTstudio 테스트 45건과 CAN-FD DBC 작성"
-          - "PM: 팀 저장소 및 브랜치·커밋 규칙 문서화, Jira·Confluence 산출물 관리"
+          - "시스템 콜, lottery 스케줄러, mprotect·NULL 페이지 보호, 커널 스레드(clone·join) 추가"
 
+      - title: 동적 메모리 할당기(Malloc Lab)
+        links:
+          - label: 저장소
+            url: https://github.com/jjongs2/csapp-labs/tree/main/06-malloc-lab
+        period: "2024.07"
+        meta: CS:APP, 개인
+        tags: [C]
+        bullets:
+          - "segregated free list 16개로 탐색 범위를 줄이고, 448바이트 이하는 크기별 리스트로 best-fit 배치"
+          - "footer를 없애 오버헤드를 헤더 8바이트로 줄이고, 앞뒤 블록 병합·힙 끝 realloc 제자리 확장 구현"
+
+      - title: C++ STL 컨테이너(ft_containers)
+        links:
+          - label: 저장소
+            url: https://github.com/jjongs2/42cursus/tree/main/12_ft_containers
+        period: "2023.02"
+        meta: 42서울, 개인
+        tags: [C++98]
+        bullets:
+          - "표준 인터페이스대로 vector·map·stack·set 구현"
+          - "map·set이 좌편향 레드블랙 트리(LLRB) 하나를 공유하고, allocator 래퍼로 할당과 생성을 분리"
+
+  - title: 팀 프로젝트
+    entries:
       - title: 스마트 선루프 시스템
         links:
           - label: 발표 자료
@@ -76,31 +102,16 @@ projects:
           - label: 저장소
             url: https://github.com/Yun-jihawan/smartSunroof
         period: "2025.04 - 2025.05"
-        meta: 교육 팀 프로젝트 (6인), PM
+        meta: 모빌리티 스쿨, 6인 팀, PM
         award: 최우수 프로젝트상
-        tags: [STM32, FreeRTOS, UART·DMA]
+        tags: [C, STM32, FreeRTOS, UART]
         bullets:
-          - "온습도·공기질·미세먼지·빗물·속도 센서로 선루프의 닫힘·틸팅·개방을 자동 결정하는 시스템"
-          - "STM32L073RZ 중앙 게이트웨이(CGW) 통합 담당: FreeRTOS 태스크 동기화, UART·DMA로 모터·HMI 보드와 ESP32 연동, 팀원 모듈 통합"
-          - "통합 테스트의 명령 무반응 문제를 디버거와 로그로 추적해 보드 간 통신 오류를 수정하고, printf HardFault는 malloc 없는 출력 라이브러리로 해결"
-          - "PM: Jira·Confluence·GitHub 협업 체계 운영, clang-format 도입"
+          - "팀원 모듈을 STM32 게이트웨이로 통합하고, FreeRTOS 태스크를 EventGroup으로 동기화"
+          - "통합 중 보율 불일치·이벤트 대기 조건·UART 포트 오류를 고치고, printf HardFault는 malloc 없는 printf로 해결"
 
   - title: 개인 프로젝트
+    print: false
     entries:
-      - title: "Æ wiki: 차량 임베디드 지식 위키"
-        url: https://ash-wiki.pages.dev/
-        short: ash-wiki.pages.dev
-        links:
-          - label: 저장소
-            url: https://github.com/jjongs2/ash-wiki
-          - label: 제작기
-            url: /posts/ash-wiki/
-        period: "2026.09 - 현재"
-        tags: [Claude Code, CI]
-        bullets:
-          - "LLM이 쓰고 모든 주장을 공개 출처로 검증해 게시하는 위키"
-          - "하네스 엔지니어링(작업 체계 설계): 작업 지침·표기 규약·출처 기준을 가이드로, 표기 검사·검증 에이전트·PR 리뷰를 센서로 두고, 반복된 실수를 찾아 하네스를 고치는 피드백 루프 운영"
-
       - title: ticket-runner
         links:
           - label: 위키
@@ -110,10 +121,9 @@ projects:
         period: "2026.09 - 현재"
         meta: 개인 도구, npm 배포
         tags: [TypeScript, Claude Code]
-        print: false
         bullets:
-          - "에이전트 워크플로우 자동화 도구"
-          - "GitHub 이슈를 받아 Claude Code 세션으로 구현하고, 테스트·타입 체크, 독립 검증 세션, PR 생성·CI 대기·병합까지 자동화하는 CLI 도구 개발"
+          - "에이전트 워크플로를 자동화하는 CLI 도구 개발"
+          - "이슈(티켓)에서 구현, 검증, PR까지 이어지는 파이프라인 구축"
 
       - title: 딥러닝 암호화폐 트레이딩 봇
         links:
@@ -123,19 +133,19 @@ projects:
             url: /posts/trading-bot/
         period: "2024.07 - 2024.08"
         tags: [Python, Docker, AWS Lambda]
-        print: false
         bullets:
           - "공개 연구 코드를 고쳐 Conv-LSTM으로 BTC 일봉 가격 예측 모델을 학습하고, 예측이 직전 가격을 따라가는 지연 현상을 찾아 평가 기준을 백테스트 수익률로 전환"
           - "GitHub Actions로 Docker 이미지 빌드, ECR push, Lambda 업데이트 자동화"
 
 credentials:
   - items:
-      - title: PCCP Python Lv.5 (1000/1000점)
+      - title: PCCP Python Lv.5(1000/1000점)
         issuer: (주)그렙
         date: "2025.09"
       - title: 모빌리티 임베디드 SW 스쿨 4기 최우수 프로젝트상
         issuer: 현대오토에버·현대엔지비·한국전파진흥협회
         date: "2025.07"
+        print: false
       - title: 정보처리기사
         issuer: 한국산업인력공단
         date: "2025.06"
@@ -153,36 +163,27 @@ school:
 skills:
   - label: 언어
     items: [C, C++, Python, TypeScript]
-  - label: 임베디드
-    items: ["STM32 (CubeMX, FreeRTOS, UART·DMA)", "Infineon AURIX TC275 (실습)", "ESP32 (BLE, MQTT)"]
-  - label: 차량 SW
-    items: [CANoe·CAPL, vTESTstudio, CAN-FD DBC]
-    print: false
-  - label: 협업·인프라
-    items: [Git·GitHub, Jira, Confluence, GitHub Actions, Docker, AWS Lambda, Claude Code]
-    print: false
+  - label: 개발 도구
+    items: [vim, VS Code, clang(cc·c++), make, lldb, leaks]
+  - label: 환경·협업
+    items: [macOS, Linux, Git·GitHub, Jira·Confluence]
 
 learning:
-  - title: 기술 블로그
-    url: /
-    period: "2023.11 - 2025.04"
-    text: "CS:APP 강의 26강 정리, Wireshark Lab 12종, 차량 SW 강의 노트"
-    print: false
   - title: 알고리즘 문제 풀이
+    print: false
     period: "2023.09 - 2025.04"
     links:
       - label: 알고리즘 스터디
         url: https://github.com/jjongs2/algorithm-study
       - label: LeetCode 데일리 챌린지
         url: https://github.com/jjongs2/leetcode
-    print: false
-  - title: ostep-projects
-    url: https://github.com/jjongs2/ostep-projects
-    period: "2024.10"
-    text: "xv6 커널 실습 과제"
-    print: false
   - title: csapp-labs
+    print: false
     url: https://github.com/jjongs2/csapp-labs
-    period: "2024.06 - 2024.07"
+    period: "2023.11 - 2024.07"
     text: "CS:APP 실습 과제"
+  - title: 기술 블로그
+    url: /
+    period: "2023.11 - 2025.04"
+    text: "CS:APP 강의 26강 정리, Wireshark Lab 12종"
     print: false
