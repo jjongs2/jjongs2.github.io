@@ -353,6 +353,12 @@ $-print-date-width: 78pt; /* Fits "2023.11 - 2024.07" at 9pt. */
   align-items: flex-start;
 }
 
+/* The meaning of a skill level, after the skills that hold it. */
+.resume-skill-desc {
+  color: var(--r-muted);
+  font-size: 0.875rem;
+}
+
 .resume-issuer {
   color: var(--r-muted);
   font-size: 0.875rem;
@@ -480,7 +486,7 @@ $-print-date-width: 78pt; /* Fits "2023.11 - 2024.07" at 9pt. */
     grid-template-columns: 57pt minmax(0, 1fr);
     align-items: first baseline; /* The label sits on the first line of its content. */
     column-gap: 13.5pt;
-    padding: 12.5pt 0;
+    padding: 9.5pt 0;
   }
 
   .resume .resume-label,
@@ -490,12 +496,13 @@ $-print-date-width: 78pt; /* Fits "2023.11 - 2024.07" at 9pt. */
   }
 
   .resume-entry + .resume-entry {
-    margin-top: 12pt;
+    margin-top: 9.5pt;
   }
 
   .resume-meta,
   .resume-date,
-  .resume-issuer {
+  .resume-issuer,
+  .resume-skill-desc {
     font-size: 8.5pt;
   }
 

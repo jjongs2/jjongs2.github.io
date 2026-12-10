@@ -37,6 +37,7 @@ layout: default
     </ul>
   </header>
 
+{% capture section_education %}
   <section class="resume-section">
     <h2 class="resume-label">교육</h2>
     <div class="resume-body">
@@ -79,7 +80,9 @@ layout: default
       {% endfor %}
     </div>
   </section>
+{% endcapture %}
 
+{% capture section_projects %}
   {% for group in resume.projects %}
     <section class="resume-section{% if group.print == false %} resume-print-hide{% endif %}">
       <h2 class="resume-label">{{ group.title }}</h2>
@@ -131,7 +134,9 @@ layout: default
       </div>
     </section>
   {% endfor %}
+{% endcapture %}
 
+{% capture section_credentials %}
   <section class="resume-section">
     <h2 class="resume-label">수상·자격</h2>
     <div class="resume-body">
@@ -150,7 +155,9 @@ layout: default
       {% endfor %}
     </div>
   </section>
+{% endcapture %}
 
+{% capture section_school %}
   <section class="resume-section">
     <h2 class="resume-label">학력</h2>
     <div class="resume-body resume-lines">
@@ -163,7 +170,9 @@ layout: default
       </p>
     </div>
   </section>
+{% endcapture %}
 
+{% capture section_skills %}
   <section class="resume-section">
     <h2 class="resume-label">기술</h2>
     <div class="resume-body resume-lines">
@@ -171,12 +180,17 @@ layout: default
         <p class="resume-line{% if group.print == false %} resume-print-hide{% endif %}">
           <span class="resume-date">{{ group.label }}</span>
           {% assign items = group.items | join: ', ' %}
-          <span class="resume-line-body"><span>{% include resume-text.html text=items %}</span></span>
+          <span class="resume-line-body">
+            <span>{% include resume-text.html text=items %}</span>
+            {% if group.desc %}<span class="resume-skill-desc">{{ group.desc }}</span>{% endif %}
+          </span>
         </p>
       {% endfor %}
     </div>
   </section>
+{% endcapture %}
 
+{% capture section_learning %}
   {% assign printable = resume.learning | where_exp: 'item', 'item.print != false' %}
   <section class="resume-section{% if printable.size == 0 %} resume-print-hide{% endif %}">
     <h2 class="resume-label">자기 학습</h2>
@@ -203,6 +217,26 @@ layout: default
       {% endfor %}
     </div>
   </section>
+{% endcapture %}
+
+{% comment %}
+  `order` in the data names the sections top to bottom; the default keeps the original order.
+{% endcomment %}
+{% if resume.order %}
+  {% assign section_order = resume.order %}
+{% else %}
+  {% assign section_order = 'education,projects,credentials,school,skills,learning' | split: ',' %}
+{% endif %}
+{% for name in section_order %}
+  {% case name %}
+    {% when 'education' %}{{ section_education }}
+    {% when 'projects' %}{{ section_projects }}
+    {% when 'credentials' %}{{ section_credentials }}
+    {% when 'school' %}{{ section_school }}
+    {% when 'skills' %}{{ section_skills }}
+    {% when 'learning' %}{{ section_learning }}
+  {% endcase %}
+{% endfor %}
 </article>
 {% endcapture %}
 
