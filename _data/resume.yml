@@ -25,6 +25,9 @@ profile:
 
 nobreak: [A-SPICE, CAN-FD] # never split at the hyphen
 
+# Sections top to bottom.
+order: [skills, projects, education, credentials, school, learning]
+
 education:
   - title: 현대오토에버 모빌리티 임베디드 SW 스쿨 4기
     period: "2024.12 - 2025.06"
@@ -46,9 +49,6 @@ education:
     subs:
       - title: POSIX 과제
         text: "Philosophers(스레드·mutex), minishell(파이프·리다이렉션·시그널 담당)"
-      - title: webserv
-        url: https://github.com/SOONG-E/Webserv
-        text: "3인 팀 C++98 HTTP 서버(select)에서 설정 파서, 응답 생성, 디렉터리 리스팅, DELETE 담당"
       - title: Inception
         url: https://github.com/jjongs2/42cursus/tree/main/13_Inception
         text: "Docker 컨테이너 9종(NGINX, WordPress, MariaDB, Redis, vsftpd 등)을 Alpine 이미지로 직접 빌드·구성"
@@ -66,7 +66,7 @@ projects:
           - label: 저장소
             url: https://github.com/jjongs2/ostep-projects
         period: "2024.10 - 2024.11"
-        meta: OSTEP, 개인
+        meta: OSTEP · 개인
         tags: [C]
         bullets:
           - "시스템 콜, lottery 스케줄러, mprotect·NULL 페이지 보호, 커널 스레드(clone·join) 추가"
@@ -76,7 +76,7 @@ projects:
           - label: 저장소
             url: https://github.com/jjongs2/csapp-labs/tree/main/06-malloc-lab
         period: "2024.07"
-        meta: CS:APP, 개인
+        meta: CS:APP · 개인
         tags: [C]
         bullets:
           - "segregated free list 16개로 탐색 범위를 줄이고, 448바이트 이하는 크기별 리스트로 best-fit 배치"
@@ -87,7 +87,7 @@ projects:
           - label: 저장소
             url: https://github.com/jjongs2/42cursus/tree/main/12_ft_containers
         period: "2023.02"
-        meta: 42서울, 개인
+        meta: 42서울 · 개인
         tags: [C++98]
         bullets:
           - "표준 인터페이스대로 vector·map·stack·set 구현"
@@ -102,12 +102,22 @@ projects:
           - label: 저장소
             url: https://github.com/Yun-jihawan/smartSunroof
         period: "2025.04 - 2025.05"
-        meta: 모빌리티 스쿨, 6인 팀, PM
+        meta: 모빌리티 스쿨 · 6인 팀 · PM
         award: 최우수 프로젝트상
         tags: [C, STM32, FreeRTOS, UART]
         bullets:
           - "팀원 모듈을 STM32 게이트웨이로 통합하고, FreeRTOS 태스크를 EventGroup으로 동기화"
           - "통합 중 보율 불일치·이벤트 대기 조건·UART 포트 오류를 고치고, printf HardFault는 malloc 없는 printf로 해결"
+
+      - title: HTTP 서버(webserv)
+        links:
+          - label: 저장소
+            url: https://github.com/SOONG-E/Webserv
+        period: "2023.03 - 2023.04"
+        meta: 42서울 · 3인 팀
+        tags: [C++98]
+        bullets:
+          - "select 기반 HTTP 서버에서 설정 파일 파서, HTTP 응답 생성, 디렉터리 리스팅, DELETE 담당"
 
   - title: 개인 프로젝트
     print: false
@@ -161,12 +171,16 @@ school:
   date: "2024.02"
 
 skills:
-  - label: 언어
-    items: [C, C++, Python, TypeScript]
+  - label: 언어 · 중
+    desc: (중간 규모 프로그램을 개발하고 주요 문제를 내부 구조 수준에서 해결)
+    items: [C, C++]
+  - label: 언어 · 하
+    desc: (동작 방식을 알고 기본 기능을 구현)
+    items: [Python, TypeScript]
   - label: 개발 도구
-    items: [vim, VS Code, clang(cc·c++), make, lldb, leaks]
-  - label: 환경·협업
-    items: [macOS, Linux, Git·GitHub, Jira·Confluence]
+    items: [vim, VS Code, clang, make, lldb, leaks]
+  - label: 인프라·협업
+    items: [macOS, Linux, Docker, Git·GitHub, Jira·Confluence]
 
 learning:
   - title: 알고리즘 문제 풀이
